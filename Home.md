@@ -14,8 +14,8 @@ Welcome to the ukuApp wiki!
    * AggrementName _(either 1 from agreement table)_ > _rental_agreement | membership_agreement
    * SignupInfo_ToBeDisplay_(column list from SignupInfo Table): > Name,PhoneNum,Address,Product,Remark | Name,PhoneNum, Remark_
    
-   ### ActivitySignupMapping table
-   * ActivityName
+   ### ActivitySignupMapping table (one-to-many)
+   * ActivityName> _(either from Activity table)_
    * Signup> _(either from SignupInfo table)_
 
    ### Product Table
