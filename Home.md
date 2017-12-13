@@ -7,7 +7,6 @@ Welcome to the ukuApp wiki!
 
    ### Activity Table
    * ActivityName: Activity1 | Activity2 
-   * ActivityType_(either 1 from activityType): > rental | membership _
    * Activity Description: > _“0元租琴” | “加入外联社” _
    * StartDate： > _1Jan2018 | 20Dec2017 _
    * EndDate: > _30Jan2018 | 25Dec2017_
