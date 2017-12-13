@@ -37,6 +37,7 @@ Welcome to the ukuApp wiki!
 
 ## Status
 `https://github.com/abigail830/ukuApp/blob/master/ukuApp/ukuApp/models.py`
+
 Command:  
    * python manage.py makemigrations ukuApp
    * python manage.py migrate
