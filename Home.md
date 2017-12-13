@@ -6,11 +6,11 @@ Welcome to the ukuApp wiki!
    * Description: > _"this is agreement detail for rental" | "this is agreement detail for membership"_
 
    ### Activity Table
-   * ActivityName: Activity1 | Activity2 
+   * **ActivityName**: Activity1 | Activity2 
    * Activity Description: > _“0元租琴” | “加入外联社” _
    * StartDate： > _1Jan2018 | 20Dec2017 _
    * EndDate: > _30Jan2018 | 25Dec2017_
-   * Status: > _active | in-active_
+   * Status: > _TRUE(active) | FALSE(in-active)_
    * Agreement _(either 1 from agreement table)_ > _rental_agreement | membership_agreement
    * SignupInfo_ToBeDisplay_(column list from SignupInfo Table): > Name,PhoneNum,Address,Product,Remark | Name,PhoneNum, Remark_
    
