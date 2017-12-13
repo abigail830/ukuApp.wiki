@@ -2,24 +2,38 @@ Welcome to the ukuApp wiki!
 
 ## DB Domain Design
    ### Agreement Table
-   * Title
-   * Description
+   * **Title**: > _rental_agreement | membership_agreement | etc_
+   * Description: > _"this is agreement detail for rental" | "this is agreement detail for membership"_
 
    ### Activity Table
-   * ActivityType
-   * Activity Description
-   * Agreement(1-to-1 map with agreement table)
-   * StartDate
-   * EndDate
-   * Status
+   * ActivityName: Activity1 | Activity2 
+   * ActivityType_(either 1 from activityType): > rental | membership _
+   * Activity Description: > _“0元租琴” | “加入外联社” _
+   * StartDate： > _1Jan2018 | 20Dec2017 _
+   * EndDate: > _30Jan2018 | 25Dec2017_
+   * Status: > _active | in-active_
+   * Agreement _(either 1 from agreement table)_ > _rental_agreement | membership_agreement
+   * SignupInfo_ToBeDisplay_(column list from SignupInfo Table): > Name,PhoneNum,Address,Product,Remark | Name,PhoneNum, Remark_
+   
+   ### ActivitySignupMapping table
+   * ActivityName
+   * Signup> _(either from SignupInfo table)_
 
    ### Product Table
-   * Name
-   * Description
+   * Name: > _UK-200S | SC-C | UK-300K | etc_
+   * Description: > _"桃花心木23寸uku" | “沙比利21寸” | "相思木26寸" | etc_
 
-   ### ProductActivityMapping
-   * Activity
-   * Product
+   ### ProductActivityMapping Table
+   * ActivityName _(either one from Activity Table): > Activity1 | Activity2_
+   * ProductList _(those from Product Table, could be many): > UK-200S, SC-C | UK-200S, UK-300K_
 
+   ### SignupInfo Table
+   * Name (mandatory)
+   * PhoneNum (mandatory)
+   * Address (mandatory?) 
+   * School (mandatory when it be chosen to be display?)
+   * ID (StaffNum, SchoolNum..etc)(mandatory when it be chosen to be display?)
+   * Product (Either one from Product Table and mandatory when it be chosen to be display)
+   * Remark (Optional)
 
 
