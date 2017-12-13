@@ -2,7 +2,7 @@ Welcome to the ukuApp wiki!
 
 ## DB Domain Design
    ### Agreement Table
-   * **Title**: > _rental_agreement | membership_agreement | etc_
+   * **AggrementName**: > _rental_agreement | membership_agreement | etc_
    * Description: > _"this is agreement detail for rental" | "this is agreement detail for membership"_
 
    ### Activity Table
@@ -11,7 +11,7 @@ Welcome to the ukuApp wiki!
    * StartDate： > _1Jan2018 | 20Dec2017 _
    * EndDate: > _30Jan2018 | 25Dec2017_
    * Status: > _TRUE(active) | FALSE(in-active)_
-   * Agreement _(either 1 from agreement table)_ > _rental_agreement | membership_agreement
+   * AggrementName _(either 1 from agreement table)_ > _rental_agreement | membership_agreement
    * SignupInfo_ToBeDisplay_(column list from SignupInfo Table): > Name,PhoneNum,Address,Product,Remark | Name,PhoneNum, Remark_
    
    ### ActivitySignupMapping table
