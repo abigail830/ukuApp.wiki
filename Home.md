@@ -1,5 +1,14 @@
 Welcome to the ukuApp wiki!
 
+## Useful Command:  
+   * Create project: django-admin startproject mysite
+   * Startup Server: python manage.py runserver
+   * Create subpage: python manage.py startapp blog
+   * python manage.py makemigrations ukuApp
+   * python manage.py migrate
+   * DB shell mode: python manage.py dbshell
+   * Create superuser for admin UI: python manage.py createsuperuser
+
 ## DB Domain Design
    ### Agreement Table
    * **AggrementName**: > _rental_agreement | membership_agreement | etc_
@@ -35,8 +44,5 @@ Welcome to the ukuApp wiki!
    * Product (Either one from Product Table and mandatory when it be chosen to be display)
    * Remark (Optional)
 
-### Useful Command:  
-   * python manage.py makemigrations ukuApp
-   * python manage.py migrate
-   * python manage.py dbshell
+
 
