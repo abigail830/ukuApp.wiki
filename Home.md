@@ -35,13 +35,8 @@ Welcome to the ukuApp wiki!
    * Product (Either one from Product Table and mandatory when it be chosen to be display)
    * Remark (Optional)
 
-## Status
-`https://github.com/abigail830/ukuApp/blob/master/ukuApp/ukuApp/models.py`
-
-Command:  
+### Useful Command:  
    * python manage.py makemigrations ukuApp
    * python manage.py migrate
-
-Error for 2nd command:
-> ValueError: Cannot alter field ukuApp.Activity.agreement into ukuApp.Activity.agreement - they do not properly define db_type (are you using a badly-written custom field?)
+   * python manage.py dbshell
 
